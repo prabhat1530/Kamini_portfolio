@@ -1,0 +1,91 @@
+:root {
+  --bg: #FAF8F5;
+  --bg-alt: #F0EDE8;
+  --fg: #1A1A1A;
+  --fg-muted: #6B6B6B;
+  --accent: #2C2C2C;
+  --border: rgba(26,26,26,0.12);
+  --border-hover: rgba(26,26,26,0.3);
+}
+
+[data-theme="dark"] {
+  --bg: #0A0A0A;
+  --bg-alt: #141414;
+  --fg: #FAF8F5;
+  --fg-muted: #999;
+  --accent: #E8E4DF;
+  --border: rgba(250,248,245,0.1);
+  --border-hover: rgba(250,248,245,0.25);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  cursor: none; /* For custom cursor */
+}
+
+html, body {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-dm-sans), sans-serif;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-cormorant), serif;
+  font-weight: 400;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  background: none;
+  border: none;
+  font-family: inherit;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.hairline-border {
+  border: 0.5px solid var(--border);
+}
+
+.hairline-border-top {
+  border-top: 0.5px solid var(--border);
+}
+
+.hairline-border-bottom {
+  border-bottom: 0.5px solid var(--border);
+}
+
+/* Custom Cursor */
+.custom-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 20px;
+  height: 20px;
+  background-color: var(--fg);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: difference;
+  transition: width 0.3s ease, height 0.3s ease;
+  transform: translate(-50%, -50%);
+}
+
+.custom-cursor.hover {
+  width: 60px;
+  height: 60px;
+  background-color: var(--fg);
+}
