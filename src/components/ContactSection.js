@@ -13,7 +13,7 @@ export default function ContactSection() {
         position: "relative",
         display: "inline-block",
       }}>
-        hello@example.com
+       kaamini.k23bdes@learner.rishihood.edu.in
         <span style={{
           position: "absolute",
           bottom: 0,
