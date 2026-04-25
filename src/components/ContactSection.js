@@ -6,7 +6,7 @@ export default function ContactSection() {
         Open to collaborations, internships, and creative partnerships.
       </p>
 
-      <a href="kaamini.k23bdes@learner.rishihood.edu.in" className="hoverable" style={{
+      <a href="mailto:kaamini.k23bdes@learner.rishihood.edu.in" className="hoverable" style={{
         fontSize: "clamp(1.5rem, 4vw, 3rem)",
         fontFamily: "var(--font-cormorant)",
         fontStyle: "italic",
